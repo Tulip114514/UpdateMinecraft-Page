@@ -5,24 +5,14 @@
   "important": true,
   "release_time": "2026-12-05T00:32:51.000343300Z",
   "changelog": "测试用",
-  "download_url": "update-2.0.0.zip",
-  "size": 7277736,
-  "sha256": "19a00487408b18305c9eda9411b6c8dc70317c2b6d046a25a8455b12f7ba7d58",
+  "download_url": "https://github.com/Tulip114514/UpdateMinecraft-Page/releases/download/v2.0.0/update-2.0.0.zip",
+  "size": 7177642,
+  "sha256": "3b07f580934cc764a3b491c4972369927f5fe8648980197f380b55e90384aae4",
   "mods": [
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "size": 2540723,
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
-    },
-    {
-      "path": "mods/SecureUpdater-1.21.1-1.1.1.jar",
-      "size": 105520,
-      "sha256": "15d975acf2597a137b4d5e4a69db755bb0e9415d6ad7772921f1ce2503fc9eff"
-    },
-    {
-      "path": "mods/SecureUpdater-1.21.1-1.2.1.jar",
-      "size": 134333,
-      "sha256": "451e22c0471dc09f09e30572e46c15192035ee137aeeea081f5044127a366cf1"
     },
     {
       "path": "mods/[Xaero的世界地图] xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
@@ -38,6 +28,11 @@
       "path": "mods/[钠] sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
       "size": 1298413,
       "sha256": "55c311153a0a5e4053c1ad5e8b108603a1aa2e7f32b20ddc04b82b9e780bda79"
+    },
+    {
+      "path": "mods/SecureUpdater-1.21.1-1.2.2.jar",
+      "size": 134926,
+      "sha256": "27ca4f32149ac08feb8e75ef36a75ac6735e84491d5b9c4b029ed33d77585b17"
     }
   ]
 }
