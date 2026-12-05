@@ -1,18 +1,78 @@
 {
-  "version": "4.0.0",
-  "ae": "Ke0KrU0CguJWsSANhH",
+  "version": "2.5.50",
+  "ae": "VueU4uyFnIZbHuFAgr",
   "channel": "release",
-  "important": false,
-  "release_time": "2026-12-05T08:54:57.704450600Z",
-  "changelog": "1. 整合包 4.0.0 正式发布；2. 内置安全更新器 1.3.1。",
-  "download_url": "https://github.com/Tulip114514/UpdateMinecraft-Page/releases/download/v4.0.0/update-4.0.0.zip",
-  "size": 573155677,
-  "sha256": "afd84827a0751b5a60744cc5535f4e5f9bf33ece730c6b2b139eaadb6700fa92",
+  "important": true,
+  "release_time": "2026-12-05T13:36:24.771074400Z",
+  "changelog": "Please upate this Minecraft!",
+  "download_url": "https://github.com/Tulip114514/UpdateMinecraft-Page/releases/download/v2.5.50/update-2.5.50.zip",
+  "size": 649503874,
+  "sha256": "0bc1621e389cdbe13e46e3aec0a5218384e995ae196f3c055bc8f4a4ec715b7d",
   "mods": [
+    {
+      "path": "mods/aerocopycats-1.1.1.jar",
+      "size": 14702,
+      "sha256": "3199c2afddb6eea98f041ea9a36aed71542213aedf0fdd0da21f6be4a1e72ae8"
+    },
     {
       "path": "mods/AeroEngine-1.3.0.jar",
       "size": 1589690,
       "sha256": "5d9f86d8345beb25189e21044ecd19c9140c77c6e9010fb1a7f2250fde775e05"
+    },
+    {
+      "path": "mods/aero_reformation-1.3.3.5.jar",
+      "size": 870533,
+      "sha256": "5a7da82f50a3bc76d1b81cbe4b4a90ccfd29ef61a59b80d30dfff46e2dabdf4f"
+    },
+    {
+      "path": "mods/another_furniture-neoforge-4.0.3-patched.jar",
+      "size": 2455203,
+      "sha256": "4bc39717f8327464a52baeb6c46b599de5e5f5a2458cea1a67e740ba751a2aeb"
+    },
+    {
+      "path": "mods/azimuth-1.4.10.jar",
+      "size": 143818,
+      "sha256": "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a"
+    },
+    {
+      "path": "mods/balm-neoforge-1.21.1-21.0.66.jar",
+      "size": 783793,
+      "sha256": "6be660e1f6d169553bf44f66d4f78bb9e96a1d66ce108d9608819e3ce6bfba34"
+    },
+    {
+      "path": "mods/bellsandwhistles-0.4.7-1.21.1.jar",
+      "size": 193619,
+      "sha256": "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca"
+    },
+    {
+      "path": "mods/bits_n_tracks-1.0.3.1-release.jar",
+      "size": 261727,
+      "sha256": "587c0a1839bf613d1ec4377d97e3b4aeb0ce4590dcc475be220581a96809586a"
+    },
+    {
+      "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "size": 328813,
+      "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "size": 1163890,
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+    },
+    {
+      "path": "mods/colorwheel-neoforge-1.3.2+mc1.21.1.jar",
+      "size": 515142,
+      "sha256": "6f881290ff7f71e36bba189d87c31fb104c668f01aac19ac0d003fac3cc1cd5f"
+    },
+    {
+      "path": "mods/compactflap-neoforge-1.21.1-1.0.4.1.jar",
+      "size": 145237,
+      "sha256": "69e9be30cfb28b7a24b0c31c0e2ae270989405cc646eef94351bbc0968e81a32"
+    },
+    {
+      "path": "mods/continuity-3.0.0+1.21.neoforge.jar",
+      "size": 1014626,
+      "sha256": "4cc0a4a09ae09c64bb567e42381652b700f9cade5067a75e83115662cc475f0a"
     },
     {
       "path": "mods/Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
@@ -20,9 +80,39 @@
       "sha256": "ae720bcc5bdff1483b0bfc7502ff885b5f27e4aaef920ba23c0f6d012c390f82"
     },
     {
+      "path": "mods/coroutil-neoforge-1.21.0-1.3.9.jar",
+      "size": 65716,
+      "sha256": "097434e256a428335cc4e9b718ad7bb9c6804c2c775aa3dd7149a6904adca2bc"
+    },
+    {
+      "path": "mods/create_furnitures-1.1.2-neoforge-1.21.1.jar",
+      "size": 515850,
+      "sha256": "efc292be1c49305ebc9f82fe9f65549fb770f119913f39f09eb7b79cb97acc9e"
+    },
+    {
       "path": "mods/CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar",
       "size": 1236490,
       "sha256": "911b612783b00d9ebef63a700d1fb96d700915991f71063a047796465ce7be84"
+    },
+    {
+      "path": "mods/forgified-fabric-api-0.116.15+2.3.1+1.21.1.jar.disabled_rollback",
+      "size": 5590061,
+      "sha256": "b152376a89cf790ca7966df220f3fa85fb8ecb603225a6a9bdb6684c94944f1e"
+    },
+    {
+      "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "size": 5612888,
+      "sha256": "bcbb5d8479032690d53debfcf61c0477080ff6d1d4dae9a9a85122b47377646a"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
+      "size": 634531,
+      "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
+      "size": 638963,
+      "sha256": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca"
     },
     {
       "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
@@ -30,14 +120,74 @@
       "sha256": "59d2a3fb3d6877e43018fd6a2b199d526074a864276a5f49091409a1cdc62fae"
     },
     {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "size": 2540723,
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "path": "mods/kotlinforforge-5.10.0-all.jar",
+      "size": 6730194,
+      "sha256": "113ed703323efec1933be98f38d0b1fb4a8bdec5c1c7c250e83a7db7778baeff"
+    },
+    {
       "path": "mods/Ksyxis-1.4.6.jar",
       "size": 23873,
       "sha256": "e044b1b25227ceb49e3fa592543af602034a0a6a85b57edfeb41668f3bedf111"
     },
     {
+      "path": "mods/ldlib2-neoforge-1.21.1-2.2.43-all.jar",
+      "size": 7698839,
+      "sha256": "ea8dbfb2116cd22a056b8e801235c8b5e91e80d6aef0d36d6c0159bb3d9fd9e7"
+    },
+    {
+      "path": "mods/let_it_walk-0.1.5.jar",
+      "size": 736672,
+      "sha256": "f0a984aaa05e956cef5223ddd3b02a341021268736ddcfd046f960c8265ec27f"
+    },
+    {
+      "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "size": 1075929,
+      "sha256": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
+    },
+    {
+      "path": "mods/melodify1.21.1neoforge-1.5.jar",
+      "size": 41505090,
+      "sha256": "b0282d84ac8ad8ace87a4d9f29e37c69d5e92ddf9c499d727f1bacd4e363aae6"
+    },
+    {
+      "path": "mods/midnightlib-neoforge-1.10.0+1.21.1.jar",
+      "size": 64794,
+      "sha256": "16ddfdcccd3cb6b18bb20e50b3ccf1c93e1b43098ac0b547af8ff3dc42cc05a4"
+    },
+    {
       "path": "mods/NeoForgeGGTU-1.2.2+mc1.21.1.jar",
       "size": 2921171,
       "sha256": "1b5708c98d12a23b5e26a30b97361010c1d712ecab2ad8893a5f28a2876c11c8"
+    },
+    {
+      "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
+      "size": 84812,
+      "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
+    },
+    {
+      "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "size": 76369,
+      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+    },
+    {
+      "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+      "size": 12986135,
+      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+    },
+    {
+      "path": "mods/sable-photomancy-1.0.1.jar",
+      "size": 1607474,
+      "sha256": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920"
+    },
+    {
+      "path": "mods/saturn-mc1.21.1-0.1.5.jar",
+      "size": 84147,
+      "sha256": "f49f4b51faeb4e9eb7568723fa259c0da1c3460f8019597f04a54c2137b76c32"
     },
     {
       "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
@@ -50,9 +200,54 @@
       "sha256": "d41d5a94a65cf44648002c35822f3094989e415a4cf1acdd0f9a2418042ba7d9"
     },
     {
+      "path": "mods/shaolib-0.1.0.jar",
+      "size": 507851,
+      "sha256": "725d7fc30cee130aa0d563170344fd28a4582280a1c7c43924408ea89c1a3bff"
+    },
+    {
+      "path": "mods/shaolib_munitions-0.1.0.jar",
+      "size": 507791,
+      "sha256": "2a044e0f9f983ea424edca40e2800c560c8e6ba7f78a100468f54df30fee0163"
+    },
+    {
+      "path": "mods/spatial-gui-1.8+1.21.1-neoforge.jar",
+      "size": 272142,
+      "sha256": "d3724245cf37f63dfd0cd6bbab07f1ea2159bb110ca9bd0343c5e4b475879ed1"
+    },
+    {
+      "path": "mods/spatial-gui-1.8+1.21.1-neoforge.jar.bak_en",
+      "size": 267947,
+      "sha256": "82c2ac5c45862df0175936aefe4764cc0d76c49f9ffa55743bfc655ffe64738f"
+    },
+    {
+      "path": "mods/stellarcreateoptimization-neoforge-1.21.1-1.1.2-beta2.jar",
+      "size": 1942153,
+      "sha256": "f1cdef8c2826dc6400eb0565ff2007aa9e22692b5c40a63438d9d073fb7e5cb3"
+    },
+    {
+      "path": "mods/struts-1.3.1.jar",
+      "size": 216678,
+      "sha256": "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863"
+    },
+    {
+      "path": "mods/synaxis-1.5.0.jar",
+      "size": 4446035,
+      "sha256": "e3c60f0ba403c745c82d6c4a99e12eef1cf41acda2a041554f43d6d5be32b592"
+    },
+    {
       "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
       "size": 120365,
       "sha256": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9"
+    },
+    {
+      "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
+      "size": 432269,
+      "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "size": 1118651,
+      "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
     },
     {
       "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
@@ -425,6 +620,11 @@
       "sha256": "db5970610308e84debb050669c721e5eb7f37b242eaec7fdf5293af2bf1d7fd6"
     },
     {
+      "path": "mods/[简单的语音聊天] voicechat-neoforge-1.21.1-2.6.27.jar",
+      "size": 4936802,
+      "sha256": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df"
+    },
+    {
       "path": "mods/[精妙核心] sophisticatedcore-1.21.1-1.5.14.2413.jar",
       "size": 1818280,
       "sha256": "3abac9ba876a2eb19ce7ab9c080b81a5383f286d6e54b7d0912b29401aca9c2c"
@@ -450,7 +650,7 @@
       "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391"
     },
     {
-      "path": "mods/[自动汉化更新] I18nUpdateMod-3.7.0-all.jar",
+      "path": "mods/[自动汉化更新] I18nUpdateMod-3.7.0-all.jar.disabled",
       "size": 49726,
       "sha256": "66fc7f6debca5bfe6d7c6aa392f6e23a712dc018ae71cbb6e0b214ff6a28142d"
     },
@@ -523,201 +723,6 @@
       "path": "mods/[鼠标手势] MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "size": 73938,
       "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b"
-    },
-    {
-      "path": "mods/aero_reformation-1.3.3.5.jar",
-      "size": 870533,
-      "sha256": "5a7da82f50a3bc76d1b81cbe4b4a90ccfd29ef61a59b80d30dfff46e2dabdf4f"
-    },
-    {
-      "path": "mods/aerocopycats-1.1.1.jar",
-      "size": 14702,
-      "sha256": "3199c2afddb6eea98f041ea9a36aed71542213aedf0fdd0da21f6be4a1e72ae8"
-    },
-    {
-      "path": "mods/another_furniture-neoforge-4.0.3-patched.jar",
-      "size": 2455203,
-      "sha256": "4bc39717f8327464a52baeb6c46b599de5e5f5a2458cea1a67e740ba751a2aeb"
-    },
-    {
-      "path": "mods/azimuth-1.4.10.jar",
-      "size": 143818,
-      "sha256": "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a"
-    },
-    {
-      "path": "mods/balm-neoforge-1.21.1-21.0.66.jar",
-      "size": 783793,
-      "sha256": "6be660e1f6d169553bf44f66d4f78bb9e96a1d66ce108d9608819e3ce6bfba34"
-    },
-    {
-      "path": "mods/bellsandwhistles-0.4.7-1.21.1.jar",
-      "size": 193619,
-      "sha256": "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca"
-    },
-    {
-      "path": "mods/bits_n_tracks-1.0.3.1-release.jar",
-      "size": 261727,
-      "sha256": "587c0a1839bf613d1ec4377d97e3b4aeb0ce4590dcc475be220581a96809586a"
-    },
-    {
-      "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
-      "size": 328813,
-      "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
-    },
-    {
-      "path": "mods/cloth-config-15.0.140-neoforge.jar",
-      "size": 1163890,
-      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
-    },
-    {
-      "path": "mods/colorwheel-neoforge-1.3.2+mc1.21.1.jar",
-      "size": 515142,
-      "sha256": "6f881290ff7f71e36bba189d87c31fb104c668f01aac19ac0d003fac3cc1cd5f"
-    },
-    {
-      "path": "mods/compactflap-neoforge-1.21.1-1.0.4.1.jar",
-      "size": 145237,
-      "sha256": "69e9be30cfb28b7a24b0c31c0e2ae270989405cc646eef94351bbc0968e81a32"
-    },
-    {
-      "path": "mods/continuity-3.0.0+1.21.neoforge.jar",
-      "size": 1014626,
-      "sha256": "4cc0a4a09ae09c64bb567e42381652b700f9cade5067a75e83115662cc475f0a"
-    },
-    {
-      "path": "mods/coroutil-neoforge-1.21.0-1.3.9.jar",
-      "size": 65716,
-      "sha256": "097434e256a428335cc4e9b718ad7bb9c6804c2c775aa3dd7149a6904adca2bc"
-    },
-    {
-      "path": "mods/create_furnitures-1.1.2-neoforge-1.21.1.jar",
-      "size": 515850,
-      "sha256": "efc292be1c49305ebc9f82fe9f65549fb770f119913f39f09eb7b79cb97acc9e"
-    },
-    {
-      "path": "mods/forgified-fabric-api-0.116.15+2.3.1+1.21.1.jar.disabled_rollback",
-      "size": 5590061,
-      "sha256": "b152376a89cf790ca7966df220f3fa85fb8ecb603225a6a9bdb6684c94944f1e"
-    },
-    {
-      "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
-      "size": 5612888,
-      "sha256": "bcbb5d8479032690d53debfcf61c0477080ff6d1d4dae9a9a85122b47377646a"
-    },
-    {
-      "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
-      "size": 634531,
-      "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47"
-    },
-    {
-      "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
-      "size": 638963,
-      "sha256": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca"
-    },
-    {
-      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-      "size": 2540723,
-      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
-    },
-    {
-      "path": "mods/kotlinforforge-5.10.0-all.jar",
-      "size": 6730194,
-      "sha256": "113ed703323efec1933be98f38d0b1fb4a8bdec5c1c7c250e83a7db7778baeff"
-    },
-    {
-      "path": "mods/ldlib2-neoforge-1.21.1-2.2.43-all.jar",
-      "size": 7698839,
-      "sha256": "ea8dbfb2116cd22a056b8e801235c8b5e91e80d6aef0d36d6c0159bb3d9fd9e7"
-    },
-    {
-      "path": "mods/let_it_walk-0.1.5.jar",
-      "size": 736672,
-      "sha256": "f0a984aaa05e956cef5223ddd3b02a341021268736ddcfd046f960c8265ec27f"
-    },
-    {
-      "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
-      "size": 1075929,
-      "sha256": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
-    },
-    {
-      "path": "mods/melodify1.21.1neoforge-1.5.jar",
-      "size": 41505090,
-      "sha256": "b0282d84ac8ad8ace87a4d9f29e37c69d5e92ddf9c499d727f1bacd4e363aae6"
-    },
-    {
-      "path": "mods/midnightlib-neoforge-1.10.0+1.21.1.jar",
-      "size": 64794,
-      "sha256": "16ddfdcccd3cb6b18bb20e50b3ccf1c93e1b43098ac0b547af8ff3dc42cc05a4"
-    },
-    {
-      "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
-      "size": 84812,
-      "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
-    },
-    {
-      "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
-      "size": 76369,
-      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
-    },
-    {
-      "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
-      "size": 12986135,
-      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
-    },
-    {
-      "path": "mods/sable-photomancy-1.0.1.jar",
-      "size": 1607474,
-      "sha256": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920"
-    },
-    {
-      "path": "mods/saturn-mc1.21.1-0.1.5.jar",
-      "size": 84147,
-      "sha256": "f49f4b51faeb4e9eb7568723fa259c0da1c3460f8019597f04a54c2137b76c32"
-    },
-    {
-      "path": "mods/shaolib-0.1.0.jar",
-      "size": 507851,
-      "sha256": "725d7fc30cee130aa0d563170344fd28a4582280a1c7c43924408ea89c1a3bff"
-    },
-    {
-      "path": "mods/shaolib_munitions-0.1.0.jar",
-      "size": 507791,
-      "sha256": "2a044e0f9f983ea424edca40e2800c560c8e6ba7f78a100468f54df30fee0163"
-    },
-    {
-      "path": "mods/spatial-gui-1.8+1.21.1-neoforge.jar",
-      "size": 272142,
-      "sha256": "d3724245cf37f63dfd0cd6bbab07f1ea2159bb110ca9bd0343c5e4b475879ed1"
-    },
-    {
-      "path": "mods/spatial-gui-1.8+1.21.1-neoforge.jar.bak_en",
-      "size": 267947,
-      "sha256": "82c2ac5c45862df0175936aefe4764cc0d76c49f9ffa55743bfc655ffe64738f"
-    },
-    {
-      "path": "mods/stellarcreateoptimization-neoforge-1.21.1-1.1.2-beta2.jar",
-      "size": 1942153,
-      "sha256": "f1cdef8c2826dc6400eb0565ff2007aa9e22692b5c40a63438d9d073fb7e5cb3"
-    },
-    {
-      "path": "mods/struts-1.3.1.jar",
-      "size": 216678,
-      "sha256": "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863"
-    },
-    {
-      "path": "mods/synaxis-1.5.0.jar",
-      "size": 4446035,
-      "sha256": "e3c60f0ba403c745c82d6c4a99e12eef1cf41acda2a041554f43d6d5be32b592"
-    },
-    {
-      "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
-      "size": 432269,
-      "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c"
-    },
-    {
-      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
-      "size": 1118651,
-      "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
     }
   ]
 }
