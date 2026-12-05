@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "ae": "Ke0KrU0CguJWsSANhH",
   "channel": "release",
   "important": true,
-  "release_time": "2026-12-05T00:32:51.000343300Z",
-  "changelog": "测试用",
-  "download_url": "https://github.com/Tulip114514/UpdateMinecraft-Page/releases/download/v2.0.0/update-2.0.0.zip",
-  "size": 7177642,
-  "sha256": "3b07f580934cc764a3b491c4972369927f5fe8648980197f380b55e90384aae4",
+  "release_time": "2026-12-05T03:55:29.000Z",
+  "changelog": "1. 修复更新安装后仍重复提示更新的问题\n2. 修复自定义 JSON 地址填写 GitHub 网页链接时无法下载的问题\n3. 更新器升级至 1.2.3",
+  "download_url": "https://github.com/Tulip114514/UpdateMinecraft-Page/releases/download/v2.0.1/update-2.0.1.zip",
+  "size": 7179144,
+  "sha256": "cb2877ddc5351ef0c7eacf8b1b8c19ff3bf4906bb436dd601d9001c44adce81a",
   "mods": [
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -30,9 +30,9 @@
       "sha256": "55c311153a0a5e4053c1ad5e8b108603a1aa2e7f32b20ddc04b82b9e780bda79"
     },
     {
-      "path": "mods/SecureUpdater-1.21.1-1.2.2.jar",
-      "size": 134926,
-      "sha256": "27ca4f32149ac08feb8e75ef36a75ac6735e84491d5b9c4b029ed33d77585b17"
+      "path": "mods/SecureUpdater-1.21.1-1.2.3.jar",
+      "size": 136549,
+      "sha256": "8b10b49cc003cbd4c82f93334d7e3c2a9736346dd7b669ef0e77e26d971898fe"
     }
   ]
 }
