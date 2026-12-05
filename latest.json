@@ -1,13 +1,13 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "ae": "Ke0KrU0CguJWsSANhH",
   "channel": "release",
   "important": false,
-  "release_time": "2026-12-05T05:08:39.049782700Z",
-  "changelog": "1. 更新器界面改为 Material Design 3 扁平风格；2. 打包内容支持世界与版本文件夹中的其他文件夹，可展开折叠、逐项勾选、全选/全不选；3. 内置安全更新器 1.3.0。",
-  "download_url": "https://github.com/Tulip114514/UpdateMinecraft-Page/releases/download/v2.0.2/update-2.0.2.zip",
-  "size": 7192971,
-  "sha256": "69580fc53275d64501c4158b83568c593beba67e68f1d072290d2c710e6fca76",
+  "release_time": "2026-12-05T05:34:54.196668800Z",
+  "changelog": "1. 更新器所有圆角与图标改为物理像素抗锯齿，界面边缘更平滑；2. 内置安全更新器 1.3.1。",
+  "download_url": "https://github.com/Tulip114514/UpdateMinecraft-Page/releases/download/v2.0.3/update-2.0.3.zip",
+  "size": 7197849,
+  "sha256": "bb6bb17615956d98c2e13f776a0bde20f49c4b3ee299d1aecc7e9e9547b5c05b",
   "mods": [
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -15,9 +15,9 @@
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
     },
     {
-      "path": "mods/SecureUpdater-1.21.1-1.3.0.jar",
-      "size": 150838,
-      "sha256": "6a571cc6e2eb755a0e785ae8905dc19727581a5f8e8bb522a5898032d18ac58d"
+      "path": "mods/SecureUpdater-1.21.1-1.3.1.jar",
+      "size": 155702,
+      "sha256": "d41d5a94a65cf44648002c35822f3094989e415a4cf1acdd0f9a2418042ba7d9"
     },
     {
       "path": "mods/[Xaero的世界地图] xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
